@@ -96,31 +96,6 @@ Especializado en liderar **células cross-product**, gestión del ciclo de vida 
       <a href="https://github.com/FranciscoLuisCarrillo/smart-eda-studio">Ver repositorio →</a>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>Automatización de Facturación Electrónica (ARCA)</h4>
-      <p>Herramienta en Python 3 conectada a los Web Services SOAP (WSAA y WSFEv1) de ARCA para emisión y validación masiva de comprobantes.</p>
-      <code>Python 3</code> <code>SOAP / XML</code> <code>APIs</code>
-    </td>
-    <td width="50%" valign="top">
-      <h4>Sistema de Gestión de Ventas e Inventario</h4>
-      <p>Arquitectura automatizada multiusuario en Google Sheets, Apps Script y tableros ejecutivos en Looker Studio en tiempo real.</p>
-      <code>Apps Script</code> <code>Looker Studio</code> <code>ETL</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>Rotten_DB — Plataforma Audiovisual</h4>
-      <p>Diseño relacional completo, modelado ER, vistas, procedimientos almacenados y triggers optimizados para consultas analíticas.</p>
-      <code>SQL Server</code> <code>Stored Procedures</code> <code>Triggers</code>
-    </td>
-    <td width="50%" valign="top">
-      <h4>Portafolio Web Interactivo</h4>
-      <p>Sitio web personal desplegado en Vercel con Next.js, Tailwind CSS y arquitectura centralizada de datos.</p>
-      <code>Next.js</code> <code>TypeScript</code> <code>Tailwind CSS</code><br /><br />
-      <a href="https://franciscocarrillo.vercel.app/">Ver en vivo →</a>
-    </td>
-  </tr>
 </table>
 
 ---
