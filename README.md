@@ -104,10 +104,10 @@ Especializado en liderar **células cross-product**, gestión del ciclo de vida 
       <a href="https://github.com/FranciscoLuisCarrillo/byma-quant-screener">Ver repositorio →</a>
     </td>
     <td width="50%" valign="top">
-      <h4>Portafolio Web Interactivo</h4>
-      <p>Sitio web personal desplegado en Vercel con Next.js, Tailwind CSS y arquitectura centralizada para presentar proyectos y métricas de impacto.</p>
-      <code>Next.js</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>Vercel</code><br /><br />
-      <a href="https://franciscocarrillo.vercel.app/">Ver en vivo →</a>
+      <h4>BYMA Market Data Warehouse & SQL Pipeline</h4>
+      <p>Data Warehouse automatizado bajo arquitectura Medallion (Bronze/Silver/Gold) con GitHub Actions, almacenamiento columnar Parquet, DuckDB e indicadores técnicos en SQL.</p>
+      <code>Python</code> <code>DuckDB</code> <code>SQL</code> <code>Parquet</code> <code>GitHub Actions</code><br /><br />
+      <a href="https://github.com/FranciscoLuisCarrillo/byma-market-data-warehouse">Ver repositorio →</a>
     </td>
   </tr>
 </table>
