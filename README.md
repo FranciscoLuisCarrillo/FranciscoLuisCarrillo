@@ -1,127 +1,87 @@
-<p align="center">
-  🌐 <a href="https://franciscocarrillo.vercel.app/"><strong>Portafolio Web</strong></a>  · 
-  📄 <a href="https://franciscocarrillo.vercel.app/cv-francisco-carrillo.pdf"><strong>Descargar CV</strong></a>  · 
-  💼 <a href="https://www.linkedin.com/in/franciscoluiscarrillo"><strong>LinkedIn</strong></a>  · 
-  ✉️ <a href="mailto:carrillo.francisco.luis@gmail.com"><strong>carrillo.francisco.luis@gmail.com</strong></a>
-</p>
+<div align="center">
 
-<p align="center">
-  🟢 <strong>Disponible para roles de Product Owner / Scrum Master / Data & BI</strong>
-</p>
+# Hola, soy Francisco Luis Carrillo 👋
+### Technical Product Owner | Data & BI Analyst | Junior Data Engineer
 
-<br />
+Especializado en el ecosistema financiero y de mercado de capitales, integrando análisis cuantitativo, arquitectura de datos (Medallion, SQL, Python) y desarrollo de soluciones end-to-end.
 
-### Resumen Profesional
+[![Portfolio](https://img.shields.io/badge/Portafolio_Web-franciscocarrillo.vercel.app-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://franciscocarrillo.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/franciscoluiscarrillo/)
 
-Especializado en liderar **células cross-product**, gestión del ciclo de vida de software (**SDLC**), interoperabilidad de plataformas transaccionales y adopción de **APIs bursátiles** en el mercado de capitales y ecosistema fintech (**Primary / A3 Mercados**). Experiencia comprobada reduciendo tiempos de onboarding en un **80%** mediante auditoría técnico-funcional, definición de KPIs y articulación entre negocio, desarrollo externo e infraestructura.
+</div>
 
 ---
 
-### Impacto en Números (KPIs)
+## 🛠️ Stack Tecnológico & Herramientas
+
+* **Lenguajes & Procesamiento:** Python (Pandas, NumPy, HTTPX, yfinance), SQL (SQL Server, PostgreSQL, DuckDB), Java, C#, JavaScript
+* **Data Engineering & BI:** Arquitectura Medallion (Bronze/Silver/Gold), Apache Parquet, ETL Pipelines, GitHub Actions (CI/CD & Cron), Power BI, Qlik, Looker Studio
+* **Finanzas Cuantitativas & APIs:** BYMA Data Public APIs, Valuación de Renta Fija (Newton-Raphson IRR, Duration, Curvas de Tasas), Análisis Técnico & Riesgo, APIs REST / SOAP
+
+---
+
+## 🚀 Proyectos Destacados
+
+### 🏛️ Ecosistema Mercado de Capitales & APIs de BYMA
 
 <table>
   <tr>
-    <td align="center" width="25%">
-      <h3><code>-80%</code></h3>
-      <strong>Tiempo de Onboarding</strong><br />
-      <sub>Auditoría técnico-funcional y KPIs operativos</sub>
+    <td width="50%" valign="top">
+      <h4>1. BYMA Market Data Warehouse & SQL Pipeline</h4>
+      <p>Data Warehouse automatizado del mercado argentino bajo arquitectura <b>Medallion (Bronze/Silver/Gold)</b>. Combina backfill histórico de 90 días con ingesta diaria programada vía <b>GitHub Actions</b> desde BYMA APIs, persistencia columnar en <b>Parquet</b> y cálculo de SMA 20/50, Bandas de Bollinger, Volatilidad y RSI 14 mediante <b>Window Functions en DuckDB</b>.</p>
+      <code>Python</code> <code>DuckDB</code> <code>SQL</code> <code>Parquet</code> <code>GitHub Actions</code> <code>Streamlit</code><br /><br />
+      <a href="https://github.com/FranciscoLuisCarrillo/byma-market-data-warehouse">Ver repositorio →</a>
     </td>
-    <td align="center" width="25%">
-      <h3><code>+4 años</code></h3>
-      <strong>Mercado de Capitales</strong><br />
-      <sub>Ecosistema Primary / A3 Mercados</sub>
+    <td width="50%" valign="top">
+      <h4>2. BYMA Fixed Income Yield Curve & Arbitrage Monitor</h4>
+      <p>Monitor en tiempo real de curvas de rendimientos para <b>LECAPs/BONCAPs (ARS)</b> y <b>Bonos Soberanos Hard Dollar (USD)</b>. Calcula TEM, TNA, TIR mediante método numérico <b>Newton-Raphson</b>, Modified Duration y ajusta curvas teóricas por regresión logarítmica para detectar desarbitrajes en puntos básicos (bps).</p>
+      <code>Python</code> <code>Newton-Raphson</code> <code>Quant Finance</code> <code>Plotly</code> <code>HTTPX</code><br /><br />
+      <a href="https://github.com/FranciscoLuisCarrillo/byma-fixed-income-curve">Ver repositorio →</a>
     </td>
-    <td align="center" width="25%">
-      <h3><code>3 Productos</code></h3>
-      <strong>Célula Cross-Product</strong><br />
-      <sub>Matriz OMS, Mobile y Ecobolsa</sub>
-    </td>
-    <td align="center" width="25%">
-      <h3><code>End-to-End</code></h3>
-      <strong>Gestión SDLC & APIs</strong><br />
-      <sub>REST/SOAP, SDKs, VMs Linux y BI</sub>
+  </tr>
+  <tr>
+    <td width="100%" colspan="2" valign="top">
+      <h4>3. BYMA Quant Screener & Market Analytics</h4>
+      <p>Screener cuantitativo y tablero de análisis técnico/estadístico en tiempo real sobre acciones líderes, bonos soberanos y cauciones de BYMA. Integra métricas de momentum, volatilidad, correlaciones y alertas operativas directamente desde los endpoints públicos de BYMA Data.</p>
+      <code>Python</code> <code>Pandas</code> <code>BYMA API</code> <code>Plotly</code> <code>Streamlit</code><br /><br />
+      <a href="https://github.com/FranciscoLuisCarrillo/byma-quant-screener">Ver repositorio →</a>
     </td>
   </tr>
 </table>
 
 ---
 
-### Trayectoria Destacada — Primary (A3 Mercados / Matba Rofex)
-
-- **Product Owner (Interoperabilidad) & Scrum Master** `(Oct 2023 – Nov 2025)`
-  - Reducción del **80%** en tiempos de implementación de onboardings tras liderar auditoría técnica entre **Matriz OMS, Mobile y Ecobolsa**.
-  - Diseño de estructura, roles y alertas automatizadas en célula cross-product bajo marco Scrum.
-- **Product Owner (reMarkets)** `(Ene 2023 – Nov 2025)`
-  - Gestión funcional y operativa del entorno de testing y trading algorítmico, despliegue de releases y mantenimiento de VMs Linux (logs vía PuTTY).
-- **Product Owner (Mobile)** `(Ene 2022 – Oct 2023)`
-  - Nexo técnico-funcional con proveedor externo para el rediseño integral UI/UX y lanzamiento de la app Mobile.
-- **Analista de Ecosistema & Developer Relations** `(Abr 2021 – Dic 2022)`
-  - Administración de repositorios open-source (SDKs en Python y .NET), soporte de APIs, workshops técnicos e informes mensuales en **Qlik**.
-
----
-
-### Habilidades & Stack Tecnológico
-
-**Gestión Ágil & Producto**
-<p>
-  <code>Scrum Master</code> <code>Product Ownership</code> <code>SDLC & Roadmap</code> <code>Interoperabilidad</code> <code>KPIs & OKRs</code> <code>Auditoría Técnico-Funcional</code>
-</p>
-
-**Tecnología, APIs & Datos**
-<p>
-  <code>Python (Pandas / FastAPI)</code> <code>SQL Server / PostgreSQL / SQLite</code> <code>REST & SOAP APIs</code> <code>Linux / VMs (PuTTY)</code> <code>Git & GitHub</code> <code>Qlik / Power BI / Looker</code> <code>Streamlit & Plotly</code>
-</p>
-
-**Dominio de Negocio**
-<p>
-  <code>Mercado de Capitales</code> <code>OMS (Matriz)</code> <code>Trading Algorítmico</code> <code>reMarkets Sandbox</code> <code>Conciliaciones & Liquidación</code>
-</p>
-
----
-
-### Proyectos Destacados
+### ⚙️ Observabilidad Fintech & Analítica Exploratoria (EDA)
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>Fintech API & Interoperability SLA Monitor</h4>
-      <p>Sistema end-to-end de observabilidad, auditoría de contratos JSON y control de cumplimiento de SLAs (latencia P95 y disponibilidad) para ecosistemas financieros.</p>
-      <code>Python</code> <code>FastAPI</code> <code>SQLite</code> <code>Streamlit</code><br /><br />
+      <h4>4. Fintech API SLA Monitor & Observability Pipeline</h4>
+      <p>Sistema de monitoreo de disponibilidad, latencia (p50/p95/p99) y cumplimiento de SLAs para servicios financieros y APIs críticas, con detección de anomalías, almacenamiento estructurado y tablero ejecutivo de observabilidad operativa.</p>
+      <code>Python</code> <code>SQL</code> <code>APIs REST</code> <code>Observability</code> <code>BI</code><br /><br />
       <a href="https://github.com/FranciscoLuisCarrillo/fintech-api-sla-monitor">Ver repositorio →</a>
     </td>
     <td width="50%" valign="top">
-      <h4>Smart EDA & Data Quality Studio</h4>
-      <p>Herramienta multipropósito de análisis exploratorio, cálculo automático de Score de Salud (0–100%), detección de outliers (IQR) y reportes ejecutivos descargables.</p>
-      <code>Python</code> <code>Pandas</code> <code>Plotly</code> <code>Streamlit</code><br /><br />
-      <a href="https://github.com/FranciscoLuisCarrillo/smart-eda-studio">Ver repositorio →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>BYMA Quant Screener & Arbitrage Monitor</h4>
-      <p>Monitor cuantitativo conectado a las APIs públicas de BYMA Data: dólar implícito MEP/CCL, brechas de arbitraje en bonos, liquidez (Spread Bid-Ask) y curva de cauciones.</p>
-      <code>Python</code> <code>BYMA API</code> <code>Pandas</code> <code>Plotly</code> <code>Streamlit</code><br /><br />
-      <a href="https://github.com/FranciscoLuisCarrillo/byma-quant-screener">Ver repositorio →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h4>BYMA Market Data Warehouse & SQL Pipeline</h4>
-      <p>Data Warehouse automatizado bajo arquitectura Medallion (Bronze/Silver/Gold) con GitHub Actions, almacenamiento columnar Parquet, DuckDB e indicadores técnicos en SQL.</p>
-      <code>Python</code> <code>DuckDB</code> <code>SQL</code> <code>Parquet</code> <code>GitHub Actions</code><br /><br />
-      <a href="https://github.com/FranciscoLuisCarrillo/byma-market-data-warehouse">Ver repositorio →</a>
+      <h4>5. Multi-Dataset Exploratory Data Analysis (EDA) App</h4>
+      <p>Aplicación web interactiva para análisis exploratorio automatizado de múltiples datasets: perfilado estadístico, detección de valores nulos y outliers, distribuciones, matrices de correlación y visualización dinámica lista para toma de decisiones.</p>
+      <code>Python</code> <code>Pandas</code> <code>Data Analytics</code> <code>EDA</code> <code>Vercel</code><br /><br />
+      <a href="https://franciscocarrillo.vercel.app/">Ver en portafolio →</a>
     </td>
   </tr>
 </table>
 
 ---
 
-### Educación & Certificaciones
+## 🎓 Formación & Credenciales
 
-| Formación / Certificación | Institución | Período |
-| :--- | :--- | :--- |
-| **Tecnicatura Universitaria en Programación** | Universidad Tecnológica Nacional (UTN - FRGP) | `Mar 2024 – Ene 2027` |
-| **Contador Público** *(Estudios Universitarios)* | Universidad Nacional de Luján (UNLu) | `Ene 2015 – Interrumpido` |
-| **Python para Finanzas (Pre-Quant)** | UCEMA | `2021` |
-| **Asesor Financiero Certificado & Idóneo Mercado de Capitales** | IAEF & CNV | `2020` |
-| **Diplomatura en Business Intelligence** | UTN | `2019` |
+* **Tecnicatura Universitaria en Programación** — Universidad Tecnológica Nacional (UTN - FRGP) *(En curso)*
+* **Diplomatura en Business Intelligence** — UTN
+* **Python para Finanzas (Pre-Quant)** — Universidad del CEMA (UCEMA)
+* **Asesor Financiero Certificado & Idóneo en Mercado de Capitales** — IAEF & CNV
+* **Google Cloud Associate Cloud Engineer (ACE)** — Preparación Get Certified Program
 
 ---
+
+<div align="center">
+  <sub>Disponible para roles de <b>Technical Product Owner</b>, <b>Data / BI Analyst</b> y <b>Junior Data Engineer</b>.</sub>
+</div>
